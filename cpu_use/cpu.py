@@ -40,4 +40,3 @@ p = psutil.Process(31168)
 print(" Got Process Name:", p.name(), "Status:", p.status())
 # p.terminate()  # Sends SIGTERM
 
-try
