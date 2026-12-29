@@ -1,0 +1,28 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE settings
+.vscode/
+
+# Python test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
