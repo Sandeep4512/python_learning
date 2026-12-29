@@ -1,10 +1,4 @@
-
-# from cpu_use.cpu_monitor import monitor_system
-
-# monitor_system()
-
-
-
+  
 import sys
 from pathlib import Path
 
@@ -19,3 +13,6 @@ from cpu_use.cpu_monitor import monitor_system
 
 # Execute function
 monitor_system()
+
+
+# 

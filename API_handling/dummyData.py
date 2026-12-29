@@ -15,3 +15,10 @@ print(f"Name: {first_user['name']['title']} {first_user['name']['first']} {first
 print(f"Email: {first_user['email']}")
 print(f"Location: {first_user['location']['city']}, {first_user['location']['country']}")
 print("-" * 40)
+
+
+
+
+for user in users:
+    email = user["email"]
+    print("Email:", email)
